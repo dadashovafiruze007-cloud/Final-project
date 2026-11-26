@@ -1,0 +1,115 @@
+/* Start Slider */
+.slider {
+  padding: 109px 0;
+}
+.slider .section-row {
+  margin-top: 58px;
+  display: flex;
+  justify-content: center;
+}
+/* End Slider */
+/* Start Help */
+.help .help-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 121px;
+  padding-bottom: 86px;
+}
+.help .help-row .help-left {
+  flex-basis: 40%;
+}
+.help .help-row .help-left h2 {
+  font-family: var(--font-roboto);
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 58px;
+  letter-spacing: -1.8px;
+  color: #161c2d;
+}
+.help .help-row .help-right {
+  flex-basis: 50%;
+}
+.help .help-row .help-right p {
+  font-family: var(--font-roboto);
+  font-weight: 400;
+  font-size: 19px;
+  line-height: 32px;
+  letter-spacing: -0.2px;
+  max-width: 469px;
+}
+/* End Help */
+/* Start skill */
+.skill {
+  background-color: var(--color-background);
+  padding: 139px 0;
+}
+.skill .skill-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 95px;
+}
+.skill .skill-row .skill-row-left {
+  display: flex;
+  gap: 26px;
+  position: relative;
+}
+.skill .skill-row .skill-row-left .left {
+  position: relative;
+  bottom: 42px;
+}
+.skill .skill-row .skill-row-left .left img,
+.skill .skill-row .skill-row-left .right img {
+  display: block;
+  margin-bottom: 26px;
+}
+.skill .skill-row .skill-row-right h2 {
+  font-family: var(--font-roboto);
+  font-weight: 700;
+  font-size: 48px;
+  leading-trim: NONE;
+  line-height: 58px;
+  letter-spacing: -1.8px;
+  color: #161c2d;
+}
+.skill .skill-row .skill-row-right p {
+  font-family: var(--font-roboto);
+  font-weight: 400;
+  font-size: 19px;
+  leading-trim: NONE;
+  line-height: 32px;
+  letter-spacing: -0.2px;
+  color: #161c2d;
+}
+/* End skill */
+/* Start Meet */
+.meet {
+  padding: 107px 0;
+}
+.meet .meet-row {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  margin-top: 68px;
+}
+.meet .meet-row .box {
+  width: 267px;
+}
+.meet .meet-row .box h2 {
+  font-family: var(--font-roboto);
+  font-weight: 700;
+  font-size: 21px;
+  line-height: 32px;
+  letter-spacing: -0.5px;
+  color: #161c2d;
+  margin-bottom: 4px;
+}
+.meet .meet-row .box span {
+  font-family: var(--font-roboto);
+  font-weight: 400;
+  font-size: 17px;
+  line-height: 29px;
+  letter-spacing: -0.2px;
+  color: #161c2d;
+}
+/* End Meet */
