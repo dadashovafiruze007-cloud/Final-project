@@ -1,0 +1,52 @@
+.sign-up {
+  background-color: var(--color-background);
+  padding: 125px 0;
+}
+.sign-up .sign-up-row form {
+  width: 350px;
+  padding: 21px 25px;
+  background-color: #ffffff;
+  border: 1px solid #e7e9ed;
+  margin: 25px auto;
+}
+.sign-up .sign-up-row label {
+  font-family: var(--font-roboto);
+  font-weight: 700;
+  font-size: 15px;
+  leading-trim: NONE;
+  line-height: 26px;
+  letter-spacing: -0.1px;
+}
+.sign-up .sign-up-row input {
+  padding: 12px 18px;
+  width: 100%;
+  border: 1px solid #e7e9ed;
+}
+.sign-up .sign-up-row .form-gr {
+  margin-bottom: 25px;
+}
+.sign-up .sign-up-row .submit {
+  padding: 14px 30px;
+  width: 100%;
+  border-radius: 10px;
+  color: #ffffff;
+  background-color: #473bf0;
+  border: none;
+}
+.sign-up .sign-up-row .account {
+  text-align: center;
+  margin-top: 46px;
+}
+.sign-up .sign-up-row .account p,
+a {
+  font-family: var(--font-roboto);
+  font-weight: 400;
+  font-size: 17px;
+  line-height: 29px;
+  letter-spacing: -0.2px;
+  text-align: center;
+  color: #161c2d;
+}
+.sign-up .sign-up-row .account a {
+  color: #473bf0;
+}
