@@ -8,6 +8,7 @@
   padding: 0;
   box-sizing: border-box;
 }
+
 .hero {
   background-color: var(--color-bg);
   padding-top: 56px;
@@ -25,13 +26,12 @@
   max-width: 518px;
   padding: 0 90px 150px 0;
 }
-.hero-row .hero-left h2 {
+.hero-row .hero-left .hero-title {
   font-family: var(--font-roboto);
   font-weight: 700;
   font-size: 60px;
   line-height: 65px;
   letter-spacing: -2px;
-  margin-bottom: 21px;
 }
 .hero-row .hero-left p {
   font-family: var(--font-roboto);
@@ -39,6 +39,7 @@
   font-size: 19px;
   line-height: 32px;
   letter-spacing: -0.2px;
+  margin-top: 21px;
 }
 .hero-row .hero-right img {
   position: relative;
@@ -50,6 +51,25 @@
   position: absolute;
   bottom: 0;
   left: 0;
+}
+.typing {
+  display: block;
+  width: 11ch;
+  text-align: left;
+  direction: ltr;
+  white-space: nowrap;
+  overflow: hidden;
+  border-right: 2px solid black;
+  animation: typing 1.5s steps(11) infinite alternate;
+}
+
+@keyframes typing {
+  from {
+    width: 0;
+  }
+  to {
+    width: 11ch;
+  }
 }
 /* Start Companies */
 .companies {
@@ -211,7 +231,7 @@
   font-size: 17px;
   line-height: 29px;
   letter-spacing: -0.2px;
-   color: #ffffff;
+  color: #ffffff;
 }
 .find-job .find-job-right {
   display: flex;
@@ -270,12 +290,12 @@
   border-radius: 10px;
   width: 79px;
   height: 44px;
-  background-color: #F4F7FA;
+  background-color: #f4f7fa;
   align-self: end;
-  color: #161C2D;
+  color: #161c2d;
 }
-.featured .featured-section .arrow i{
-  color: #161C2D;
+.featured .featured-section .arrow i {
+  color: #161c2d;
 }
 .featured .featured-row {
   display: flex;
