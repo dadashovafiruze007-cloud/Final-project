@@ -152,6 +152,11 @@
   background-color: #ffffff;
   padding: 26px 32px;
   border-radius: 10px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+.job .job-row .box:hover {
+  background-color: #473bf0;
 }
 
 .job .job-row .box h2 {
@@ -169,6 +174,10 @@
   line-height: 26px;
   letter-spacing: -0.1px;
   color: var(--color-bg-primary);
+}
+.job .job-row .box:hover h2,
+.job .job-row .box:hover p {
+  color: #ffffff;
 }
 /* End Job */
 /* Start Find Job */
