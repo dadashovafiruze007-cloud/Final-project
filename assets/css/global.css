@@ -191,6 +191,20 @@
 }
 .find-job .find-job-row .find-job-left {
   position: relative;
+  animation-name: moveImage;
+  animation-duration: 1.5s;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+}
+
+@keyframes moveImage {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-20px);
+  }
 }
 .find-job .find-job-row .find-job-left .bg-color {
   width: 397px;
@@ -329,6 +343,11 @@
   width: 255px;
   height: 279px;
   position: relative;
+  transition: all 0.3s ease;
+  z-index: 9999;
+}
+.featured .featured-row .box:hover {
+  box-shadow: 0 10px 30px rgba(22, 28, 45, 0.2);
 }
 .featured .featured-row .box span {
   font-family: var(--font-roboto);
@@ -390,6 +409,10 @@
 .news-row .box {
   width: 350px;
   border-radius: 10px;
+  transition: all 0.3s ease;
+}
+.news .news-row .box:hover {
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
 }
 .news-row .box img {
   display: block;
