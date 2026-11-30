@@ -1,0 +1,156 @@
+.footer {
+  width: 100%;
+  background-color: var(--main-black);
+  padding: 120px 0;
+}
+.footer_inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 30px;
+}
+.footer_brand {
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+}
+.footer_logo {
+  font-weight: 700;
+  font-size: 28px;
+  color: var(--main-white);
+  font-family: var(--main-rubik);
+  letter-spacing: -0.16px;
+}
+
+.footer_desc {
+  max-width: 274px;
+  line-height: 26px;
+  font-size: 15px;
+  font-weight: 400;
+  color: var(--main-white);
+  opacity: 65%;
+}
+.footer_socials {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  flex-shrink: 0;
+}
+.footer_socials-link {
+  display: inline-flex;
+  transition: all 0.25s ease;
+  /* background-color: var(--main-gray); */
+  opacity: 0.8;
+  cursor: pointer;
+}
+.footer_socials-link:hover {
+  color: var(--main-green);
+  transform: translateY(-5px) scale(1.1);
+  opacity: 0.8;
+}
+.footer_socials-link:hover .footer_socials-icon {
+  filter: brightness(0) saturate(100%) invert(77%) sepia(35%) saturate(583%)
+    hue-rotate(84deg) brightness(91%) contrast(88%);
+}
+.footer_socials-icon {
+  width: 18px;
+  height: 18px;
+  object-fit: contain;
+}
+.footer_cols {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 81px;
+  flex: 1;
+}
+.footer_col {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.footer_col-title {
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 26px;
+  color: var(--main-white);
+  opacity: 65%;
+}
+.footer_link {
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 40px;
+  color: var(--main-white);
+  transition:
+    color 0.2s ease,
+    transform 0.2s ease;
+}
+.footer_link:hover {
+  color: var(--main-green);
+  transform: translateX(3px);
+}
+
+/* Kicik desktop / Laptop (1250px ve asagi) */
+@media (max-width: 1250px) {
+  .footer_cols {
+    gap: 48px;
+  }
+  .footer_link {
+    white-space: nowrap;
+  }
+}
+
+/*Tablet (992px ve asagi)*/
+@media (max-width: 992px) {
+  .footer {
+    padding: 80px 0;
+  }
+
+  .footer_inner {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .footer_logo {
+    font-size: 24px;
+  }
+
+  .footer_desc {
+    max-width: 100%;
+  }
+
+  .footer_cols {
+    width: 100%;
+    flex-wrap: wrap;
+    gap: 24px;
+  }
+}
+
+/*Mobil (600px ve asagi)*/
+@media (max-width: 600px) {
+  .footer {
+    padding: 56px 0;
+  }
+
+  .footer_brand {
+    gap: 24px;
+  }
+
+  .footer_logo {
+    font-size: 20px;
+  }
+
+  .footer_cols {
+    flex-direction: column;
+    gap: 32px;
+
+    .footer_col {
+      gap: 12px;
+    }
+
+    .footer_link {
+      font-size: 15px;
+      line-height: 28px;
+    }
+  }
+}

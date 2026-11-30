@@ -7,25 +7,72 @@
     <!-- Fontawesome -->
     <link
       rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" />
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+    />
     <!-- Fontlar -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap"
-      rel="stylesheet" />
+      rel="stylesheet"
+    />
     <!-- Bootstrap link -->
     <link
       href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
       rel="stylesheet"
       integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
-      crossorigin="anonymous" />
+      crossorigin="anonymous"
+    />
     <link rel="stylesheet" href="assets/css/global.css" />
     <link rel="stylesheet" href="assets/css/pages/login-sign-up.css" />
   </head>
   <body>
     <!-- Header start -->
+    <header class="header">
+      <div class="container">
+        <div class="header_inner">
+          <a class="logo" href="index.html">Brainwave.io</a>
 
+          <input type="checkbox" id="menu-toggle" class="menu-toggle" />
+
+          <nav class="navbar">
+            <ul class="nav-list">
+              <li class="nav-item nav-home">
+                <a class="nav-link active" href="index.html">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="about-us.html">About us</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="support.html">Support</a>
+              </li>
+              <li class="nav-item nav-login">
+                <a class="nav-link" href="login.html">Login</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="sign-up.html">Sign up</a>
+              </li>
+            </ul>
+          </nav>
+
+          <label for="menu-toggle" class="hamburger">
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.5"
+              stroke-linecap="round"
+            >
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+          </label>
+        </div>
+      </div>
+    </header>
     <!-- End Start -->
     <!-- Start Sign-up -->
     <section class="sign-up">
@@ -38,20 +85,20 @@
         <div class="sign-up-row">
           <form action="">
             <div class="form-gr">
-                <label for="">First & Last Name</label>
-                <input type="text" placeholder="i.e. John Doe">
-            </div>
-             <div class="form-gr">
-                <label for="">Email</label>
-                <input type="text" placeholder="i.e. john@mail.com">
-            </div>
-             <div class="form-gr">
-                <label for="">Password</label>
-                <input type="text" placeholder="********">
+              <label for="">First & Last Name</label>
+              <input type="text" placeholder="i.e. John Doe" />
             </div>
             <div class="form-gr">
-                <label for="">Confirm Password</label>
-                <input type="text" placeholder="********">
+              <label for="">Email</label>
+              <input type="text" placeholder="i.e. john@mail.com" />
+            </div>
+            <div class="form-gr">
+              <label for="">Password</label>
+              <input type="text" placeholder="********" />
+            </div>
+            <div class="form-gr">
+              <label for="">Confirm Password</label>
+              <input type="text" placeholder="********" />
             </div>
             <button class="submit">Create an account</button>
           </form>
@@ -63,7 +110,123 @@
     </section>
     <!-- End Sign-up -->
     <!-- Start Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer_inner">
+          <div class="footer_brand">
+            <h6 class="footer_logo">Brainwave.io</h6>
+            <p class="footer_desc">
+              With lots of unique blocks, you can easily build a page without
+              coding. Build your next landing page.
+            </p>
+            <div class="footer_socials">
+              <a class="footer_socials-link" href="#">
+                <img
+                  class="footer_socials-icon"
+                  src="./assets/images/icons/twitter.svg"
+                  alt="Twitter"
+                />
+              </a>
+              <a class="footer_socials-link" href="#">
+                <img
+                  class="footer_socials-icon"
+                  src="./assets/images/icons/facebook.svg"
+                  alt="Facebook"
+                />
+              </a>
+              <a class="footer_socials-link" href="#">
+                <img
+                  class="footer_socials-icon"
+                  src="./assets/images/icons/instagram.svg"
+                  alt="instagram"
+                />
+              </a>
+              <a class="footer_socials-link" href="#">
+                <img
+                  class="footer_socials-icon"
+                  src="./assets/images/icons/linkedIn.svg"
+                  alt="LinkedIn"
+                />
+              </a>
+            </div>
+          </div>
 
+          <div class="footer_cols">
+            <div class="footer_col">
+              <h6 class="footer_col-title">Company</h6>
+              <ul class="footer_list">
+                <li class="footer_item">
+                  <a class="footer_link" href="#">About us</a>
+                </li>
+                <li class="footer_item">
+                  <a class="footer_link" href="#">Contact us</a>
+                </li>
+                <li class="footer_item">
+                  <a class="footer_link" href="#">Careers</a>
+                </li>
+                <li class="footer_item">
+                  <a class="footer_link" href="#">Press</a>
+                </li>
+              </ul>
+            </div>
+
+            <div class="footer_col">
+              <h6 class="footer_col-title">Product</h6>
+              <ul class="footer_list">
+                <li class="footer_item">
+                  <a class="footer_link" href="#">Features</a>
+                </li>
+                <li class="footer_item">
+                  <a class="footer_link" href="#">Pricing</a>
+                </li>
+                <li class="footer_item">
+                  <a class="footer_link" href="#">News</a>
+                </li>
+                <li class="footer_item">
+                  <a class="footer_link" href="#">Help desk</a>
+                </li>
+                <li class="footer_item">
+                  <a class="footer_link" href="#">Support</a>
+                </li>
+              </ul>
+            </div>
+
+            <div class="footer_col">
+              <h6 class="footer_col-title">Services</h6>
+              <ul class="footer_list">
+                <li class="footer_item">
+                  <a class="footer_link" href="#">Digital Marketing</a>
+                </li>
+                <li class="footer_item">
+                  <a class="footer_link" href="#">Content Writing</a>
+                </li>
+                <li class="footer_item">
+                  <a class="footer_link" href="#">SEO for Business</a>
+                </li>
+                <li class="footer_item">
+                  <a class="footer_link" href="#">UI Design</a>
+                </li>
+              </ul>
+            </div>
+
+            <div class="footer_col">
+              <h6 class="footer_col-title">Legal</h6>
+              <ul class="footer_list">
+                <li class="footer_item">
+                  <a class="footer_link" href="#">Privacy Policy</a>
+                </li>
+                <li class="footer_item">
+                  <a class="footer_link" href="#">Terms & Conditions </a>
+                </li>
+                <li class="footer_item">
+                  <a class="footer_link" href="#">Return Policy</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
     <!-- End Footer -->
   </body>
 </html>
