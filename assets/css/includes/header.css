@@ -1,11 +1,14 @@
-
 /* HEADER */
 .site-header {
   width: 100%;
   padding: 25px 0;
-  background: #ffffff;
+  background-color: #ffffff;
   position: relative;
   z-index: 999;
+}
+/* Yalnız ana səhifənin menyusu */
+.home-page header {
+  background-color: var(--color-bg);
 }
 
 .site-header-inner {
@@ -15,11 +18,11 @@
 }
 
 .site-logo {
-  font-family: var(--main-rubik);
+  --font-rubric: “Rubik”, sans-serif;
   font-size: 24px;
   font-weight: 700;
   letter-spacing: -0.13px;
-  color: var(--main-black);
+  color: #161c2d;
   text-decoration: none;
   white-space: nowrap;
 }
@@ -68,7 +71,7 @@
   font-size: 15px;
   font-weight: 700;
   line-height: 26px;
-  color: var(--main-black);
+  color: #161c2d;
   text-decoration: none;
   transition: color 0.3s ease;
 }
@@ -91,7 +94,7 @@
 .site-hamburger {
   align-items: center;
   justify-content: center;
-  color: var(--main-black);
+  color: #161c2d;
   cursor: pointer;
   z-index: 10002;
 }
@@ -130,7 +133,6 @@
 
 /* MOBILE - ONLY 600px AND BELOW */
 @media (max-width: 600px) {
-
   .site-header {
     padding: 16px 0;
     z-index: 99999;
@@ -150,26 +152,19 @@
     position: fixed;
     top: 0;
     right: -280px;
-
     width: 260px;
     max-width: 85vw;
-
     height: 100vh;
     height: 100dvh;
 
     background-color: #ffffff !important;
     background-image: none !important;
     opacity: 1 !important;
-
     box-shadow: -5px 0 15px rgba(0, 0, 0, 0.15);
-
     padding: 80px 30px 30px;
-
     display: flex;
     flex-direction: column;
-
     transition: right 0.3s ease;
-
     z-index: 10001;
     isolation: isolate;
   }
@@ -185,7 +180,6 @@
     flex-direction: column;
     align-items: flex-start;
     gap: 20px;
-
     width: 100%;
     padding: 0;
     margin: 0;

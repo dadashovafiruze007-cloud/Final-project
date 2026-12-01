@@ -1,9 +1,8 @@
-
 /* FOOTER */
 .site-footer {
   width: 100%;
   background-color: var(--color-bg-primary);
-  padding: 120px 0;
+  padding: 70px 0;
 }
 
 .site-footer-inner {
@@ -23,8 +22,8 @@
 .site-footer-logo {
   font-weight: 700;
   font-size: 28px;
-  color: var(--main-white);
-  font-family: var(--main-rubik);
+  color: #ffffff;
+  font-family: var(--font-rubric);
   letter-spacing: -0.16px;
   margin: 0;
 }
@@ -34,7 +33,7 @@
   line-height: 26px;
   font-size: 15px;
   font-weight: 400;
-  color: var(--main-white);
+  color: #ffffff;
   opacity: 0.65;
   margin: 0;
 }
@@ -60,8 +59,8 @@
 }
 
 .site-footer-social-link:hover .site-footer-social-icon {
-  filter: brightness(0) saturate(100%) invert(77%) sepia(35%)
-    saturate(583%) hue-rotate(84deg) brightness(91%) contrast(88%);
+  filter: brightness(0) saturate(100%) invert(77%) sepia(35%) saturate(583%)
+    hue-rotate(84deg) brightness(91%) contrast(88%);
 }
 
 .site-footer-social-icon {
@@ -89,7 +88,7 @@
   font-size: 15px;
   font-weight: 400;
   line-height: 26px;
-  color: var(--main-white);
+  color: #ffffff;
   opacity: 0.65;
   margin: 0;
 }
@@ -105,7 +104,7 @@
   font-size: 17px;
   font-weight: 400;
   line-height: 40px;
-  color: var(--main-white);
+  color: #ffffff;
   text-decoration: none;
   transition:
     color 0.2s ease,
@@ -113,7 +112,7 @@
 }
 
 .site-footer-link:hover {
-  color: var(--main-green);
+  color: var(--color-success);
   transform: translateX(3px);
 }
 
@@ -155,6 +154,7 @@
 }
 
 /* MOBILE */
+/* MOBILE */
 @media (max-width: 600px) {
   .site-footer {
     padding: 56px 0;
@@ -162,6 +162,8 @@
 
   .site-footer-brand {
     gap: 24px;
+    align-items: center;
+    text-align: center;
   }
 
   .site-footer-logo {
@@ -170,10 +172,13 @@
 
   .site-footer-cols {
     flex-direction: column;
+    align-items: center;
+    text-align: center;
     gap: 32px;
   }
 
   .site-footer-col {
+    align-items: center;
     gap: 12px;
   }
 
@@ -181,5 +186,9 @@
     font-size: 15px;
     line-height: 28px;
     white-space: normal;
+  }
+
+  .site-footer-socials {
+    justify-content: center;
   }
 }
