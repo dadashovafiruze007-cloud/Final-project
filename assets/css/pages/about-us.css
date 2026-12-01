@@ -239,17 +239,24 @@
   .meet {
     padding: 35px 0;
   }
+
   .meet .meet-row {
     margin-top: 20px;
     justify-content: center;
   }
+
   .meet .meet-row .box {
+    width: 100%;
+    max-width: 267px;
     flex-basis: 100%;
+    text-align: center;
   }
+
   .meet .meet-row .box h2 {
     font-size: 14px;
     line-height: 20px;
   }
+
   .meet .meet-row .box span {
     font-size: 12px;
     line-height: 18px;
